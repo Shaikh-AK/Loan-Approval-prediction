@@ -1,0 +1,501 @@
+Person_Age,Income,Education,Gender,Employment_Experience,Home_Ownership,Loan_Amount,Loan_Approved
+24,34784,Bachelor,Female,4,Own,1418000,Yes
+51,104751,Master,Male,3,Mortgage,2360000,No
+47,145140,Master,Male,21,Rent,6653000,No
+38,132774,Bachelor,Male,2,Rent,4240000,No
+38,55630,Bachelor,Female,1,Mortgage,408000,Yes
+55,79007,Master,Male,4,Own,3375000,No
+24,89032,Diploma,Male,2,Mortgage,2182000,No
+48,52219,Master,Male,18,Own,445000,Yes
+29,54930,Bachelor,Female,4,Rent,496000,Yes
+24,50766,High School,Female,0,Mortgage,1707000,No
+42,149296,High School,Male,4,Rent,624000,Yes
+60,116982,Master,Male,30,Rent,1776000,Yes
+50,129312,High School,Male,30,Own,1090000,Yes
+51,126154,Diploma,Female,24,Mortgage,2812000,Yes
+49,144689,Diploma,Female,3,Mortgage,3047000,Yes
+52,33686,High School,Male,27,Rent,876000,Yes
+41,134613,Diploma,Male,15,Rent,2001000,Yes
+26,28652,Bachelor,Female,4,Mortgage,100000,Yes
+54,81805,High School,Female,5,Rent,2476000,No
+39,97276,Master,Male,20,Rent,1867000,Yes
+41,66522,Master,Male,10,Rent,2126000,No
+35,39002,Diploma,Female,0,Own,273000,Yes
+28,44999,High School,Female,2,Mortgage,119000,Yes
+58,127207,Bachelor,Female,14,Mortgage,1707000,Yes
+52,61434,High School,Male,2,Mortgage,1413000,No
+46,60343,Diploma,Male,9,Rent,1215000,Yes
+37,140037,PhD,Female,8,Rent,5500000,No
+53,38703,PhD,Female,33,Own,750000,Yes
+42,138985,Master,Female,2,Rent,3669000,No
+38,139727,Diploma,Male,11,Rent,4094000,No
+39,97813,Bachelor,Female,19,Rent,294000,Yes
+30,41519,Bachelor,Male,9,Rent,1067000,No
+24,40262,Diploma,Male,5,Own,719000,Yes
+43,57013,Bachelor,Female,4,Mortgage,1219000,No
+56,95064,High School,Female,28,Rent,629000,Yes
+23,39969,Diploma,Female,4,Own,1519000,No
+55,79235,Bachelor,Female,11,Mortgage,3593000,No
+54,35013,High School,Male,17,Mortgage,106000,Yes
+32,90237,High School,Female,7,Mortgage,2677000,Yes
+46,22749,Master,Male,13,Rent,845000,No
+27,112175,PhD,Male,2,Mortgage,1694000,Yes
+51,27201,Bachelor,Female,32,Rent,1040000,No
+49,45327,Master,Female,29,Rent,1409000,No
+35,42703,PhD,Female,6,Rent,1911000,No
+23,128030,High School,Male,4,Own,6034000,No
+59,26939,Bachelor,Female,14,Rent,106000,Yes
+38,75804,Diploma,Male,15,Rent,1703000,Yes
+56,96849,High School,Female,21,Mortgage,2631000,Yes
+48,87079,Master,Female,14,Rent,762000,Yes
+52,108493,Bachelor,Female,4,Rent,1895000,Yes
+51,124403,Bachelor,Male,21,Rent,5901000,No
+28,71172,High School,Male,3,Rent,195000,Yes
+35,127669,High School,Male,3,Rent,2913000,No
+39,61339,Master,Female,4,Rent,2500000,No
+40,147975,High School,Female,21,Rent,2501000,Yes
+22,85588,Diploma,Male,0,Mortgage,2060000,No
+42,115682,Diploma,Female,19,Mortgage,5436000,Yes
+27,133751,Bachelor,Female,7,Own,3189000,Yes
+50,123045,Bachelor,Male,0,Own,987000,Yes
+48,130647,Bachelor,Male,17,Mortgage,572000,No
+57,89747,High School,Female,20,Mortgage,4083000,No
+50,25651,Diploma,Female,11,Own,365000,Yes
+35,84101,Master,Male,11,Mortgage,2118000,Yes
+59,43594,Bachelor,Female,14,Mortgage,269000,Yes
+37,135586,Bachelor,Female,8,Mortgage,2913000,Yes
+34,50777,Bachelor,Female,6,Own,2274000,No
+57,49649,Master,Female,28,Rent,1247000,No
+35,52420,High School,Female,10,Rent,2447000,No
+24,103534,Diploma,Male,2,Own,1440000,Yes
+39,94260,Bachelor,Male,19,Own,2376000,Yes
+52,143350,Diploma,Male,27,Rent,5955000,Yes
+28,74114,Master,Female,9,Own,1676000,Yes
+39,56696,Bachelor,Male,15,Own,842000,Yes
+26,26403,Master,Male,3,Mortgage,1092000,No
+48,20919,Master,Female,23,Rent,417000,Yes
+40,68570,Bachelor,Male,7,Rent,1811000,No
+34,140357,Master,Male,4,Mortgage,6586000,No
+30,88088,Bachelor,Male,5,Mortgage,932000,Yes
+43,136162,Master,Male,24,Mortgage,2160000,Yes
+47,33217,Diploma,Male,16,Mortgage,114000,Yes
+58,32131,Bachelor,Female,13,Mortgage,643000,No
+38,128350,Bachelor,Male,9,Rent,1439000,Yes
+27,33876,High School,Male,2,Rent,1127000,No
+54,26755,Diploma,Female,23,Rent,277000,Yes
+46,72532,Master,Male,9,Own,2397000,Yes
+49,140230,Bachelor,Female,17,Mortgage,1980000,Yes
+24,109620,High School,Female,2,Rent,2010000,No
+33,32884,Diploma,Female,4,Own,593000,Yes
+51,128827,High School,Male,32,Rent,4505000,No
+54,129665,High School,Male,12,Rent,3042000,Yes
+38,124091,Master,Female,1,Rent,2311000,No
+53,137345,Bachelor,Male,13,Rent,5661000,No
+54,51184,Diploma,Female,19,Mortgage,1449000,Yes
+36,147345,Bachelor,Male,1,Rent,1744000,Yes
+56,61690,High School,Male,11,Mortgage,2678000,No
+32,124264,Diploma,Female,2,Own,2207000,Yes
+30,95317,Bachelor,Female,6,Rent,362000,Yes
+48,121332,Bachelor,Female,21,Rent,3003000,Yes
+46,101617,PhD,Female,27,Mortgage,783000,Yes
+26,103523,Bachelor,Male,3,Rent,1343000,Yes
+54,100117,Bachelor,Female,31,Mortgage,3641000,No
+28,121270,Master,Female,2,Rent,972000,Yes
+53,116076,Master,Male,27,Own,4541000,No
+21,37491,Bachelor,Male,1,Mortgage,1691000,No
+52,127387,PhD,Female,25,Rent,3809000,Yes
+52,89689,Master,Male,25,Rent,3110000,No
+52,62001,Master,Female,18,Mortgage,2159000,No
+47,86849,High School,Male,7,Rent,4140000,No
+39,145708,Bachelor,Male,11,Rent,2581000,Yes
+49,131485,Bachelor,Male,25,Rent,1248000,Yes
+32,128381,Bachelor,Male,13,Rent,3323000,Yes
+52,80164,Bachelor,Female,31,Mortgage,2127000,Yes
+43,121938,PhD,Female,4,Mortgage,1242000,Yes
+39,70062,PhD,Female,12,Rent,2116000,No
+41,109202,Diploma,Female,2,Mortgage,289000,Yes
+43,103143,Bachelor,Male,16,Rent,4608000,No
+22,52474,Bachelor,Female,3,Rent,744000,Yes
+26,54640,Diploma,Female,0,Own,209000,Yes
+30,27947,High School,Female,7,Mortgage,195000,Yes
+25,38170,High School,Female,6,Rent,498000,Yes
+38,76370,Master,Female,16,Rent,1115000,Yes
+47,82124,Bachelor,Female,11,Own,288000,Yes
+47,41465,PhD,Female,3,Mortgage,616000,Yes
+39,74196,Bachelor,Female,19,Rent,807000,Yes
+55,98543,PhD,Female,33,Rent,1913000,Yes
+43,50234,Bachelor,Male,14,Mortgage,990000,Yes
+24,63971,Master,Male,5,Rent,1126000,Yes
+51,67776,High School,Female,0,Rent,1158000,No
+43,85657,Bachelor,Male,15,Rent,525000,Yes
+46,67631,Master,Male,1,Rent,214000,Yes
+43,115803,Master,Female,23,Own,1308000,Yes
+43,62574,Master,Female,17,Mortgage,2303000,No
+24,76407,High School,Female,5,Own,3635000,No
+43,69330,Diploma,Male,14,Own,3100000,No
+52,43779,High School,Male,2,Mortgage,1103000,No
+33,109147,High School,Female,0,Rent,2888000,No
+45,50608,Bachelor,Female,9,Rent,834000,Yes
+22,58594,Bachelor,Male,2,Mortgage,2203000,No
+34,123058,Master,Female,2,Rent,4575000,No
+38,143352,Master,Male,17,Mortgage,5854000,No
+60,107210,Bachelor,Female,8,Mortgage,4631000,No
+29,139126,Master,Female,5,Rent,3058000,No
+32,131045,High School,Female,2,Own,4885000,No
+37,82518,Diploma,Female,8,Rent,3226000,No
+60,120138,Bachelor,Male,16,Rent,1945000,Yes
+55,62687,Master,Male,0,Own,2805000,No
+22,79865,High School,Male,2,Rent,506000,Yes
+30,89607,Bachelor,Female,9,Mortgage,4278000,No
+53,144865,Bachelor,Female,32,Mortgage,5421000,No
+23,130313,High School,Female,1,Mortgage,820000,Yes
+55,83603,Bachelor,Male,31,Rent,2691000,No
+32,104837,Master,Male,12,Rent,375000,Yes
+57,46306,Bachelor,Female,35,Rent,1733000,No
+32,124571,Diploma,Female,5,Rent,4829000,No
+38,91895,Master,Female,17,Mortgage,2730000,Yes
+47,89254,Diploma,Male,16,Rent,3697000,No
+26,119617,Master,Male,0,Rent,778000,Yes
+43,102279,Diploma,Female,6,Mortgage,1503000,Yes
+41,29420,Bachelor,Female,15,Rent,619000,Yes
+52,57460,Diploma,Male,5,Rent,227000,Yes
+60,42973,Diploma,Female,15,Rent,972000,Yes
+47,115536,Master,Male,22,Own,1641000,Yes
+37,24569,High School,Male,2,Mortgage,493000,Yes
+37,46312,High School,Female,9,Rent,998000,Yes
+37,97668,Diploma,Female,4,Mortgage,4146000,No
+53,110324,Bachelor,Female,18,Mortgage,1593000,Yes
+33,85430,Master,Male,3,Mortgage,3683000,No
+27,131894,PhD,Female,8,Rent,2848000,Yes
+34,139463,Diploma,Female,1,Rent,2382000,No
+21,37173,Bachelor,Female,2,Mortgage,934000,No
+25,143827,High School,Male,5,Rent,3051000,No
+24,99869,Bachelor,Female,5,Own,1382000,Yes
+51,102709,PhD,Female,28,Mortgage,2580000,Yes
+49,32362,Bachelor,Female,5,Rent,291000,Yes
+48,100843,Bachelor,Male,27,Mortgage,1834000,Yes
+39,114343,Diploma,Female,12,Mortgage,3205000,Yes
+49,95503,Master,Male,29,Mortgage,2007000,Yes
+27,30984,Bachelor,Male,7,Rent,1236000,No
+57,88020,High School,Female,20,Mortgage,1215000,Yes
+41,141673,Diploma,Male,8,Own,6603000,No
+58,114044,High School,Female,4,Mortgage,4345000,No
+27,37863,Diploma,Male,0,Mortgage,1761000,No
+40,144792,High School,Female,8,Mortgage,5872000,No
+48,144655,Bachelor,Female,24,Rent,1235000,Yes
+40,42021,Bachelor,Female,11,Rent,1102000,No
+38,124115,Diploma,Male,9,Rent,1219000,Yes
+27,72873,Bachelor,Male,2,Own,2889000,No
+36,97179,PhD,Male,10,Own,2806000,Yes
+30,77874,Master,Male,7,Own,1099000,Yes
+33,121741,Bachelor,Female,14,Rent,5449000,No
+48,149566,Diploma,Male,21,Mortgage,1092000,Yes
+46,123365,Master,Male,17,Mortgage,3447000,Yes
+45,141079,Diploma,Male,24,Rent,4961000,No
+35,142984,Diploma,Male,7,Mortgage,673000,Yes
+59,31713,Master,Female,33,Own,936000,Yes
+24,52940,Bachelor,Female,2,Own,2093000,No
+34,113842,Bachelor,Male,2,Rent,581000,Yes
+25,96710,Bachelor,Female,2,Mortgage,2472000,Yes
+34,26519,Bachelor,Female,2,Mortgage,368000,Yes
+59,32356,Diploma,Male,4,Mortgage,1051000,No
+35,87671,Diploma,Male,14,Mortgage,654000,Yes
+57,100102,Diploma,Male,28,Mortgage,4515000,No
+40,41803,High School,Male,4,Rent,1804000,No
+48,42268,Master,Male,25,Own,446000,Yes
+39,36814,Diploma,Male,1,Own,621000,Yes
+31,93444,Bachelor,Female,3,Mortgage,2713000,No
+51,21020,Master,Male,23,Rent,736000,No
+59,94416,Master,Female,10,Rent,2111000,Yes
+31,81871,Bachelor,Male,9,Mortgage,752000,Yes
+52,80578,Bachelor,Male,29,Rent,547000,Yes
+31,108306,PhD,Female,0,Mortgage,5198000,No
+49,87942,Bachelor,Female,0,Rent,2018000,No
+52,114608,Master,Female,31,Mortgage,4829000,No
+38,119310,Master,Male,10,Mortgage,2886000,Yes
+50,139616,Master,Male,16,Rent,6203000,No
+31,123902,High School,Male,6,Mortgage,748000,Yes
+24,87302,Bachelor,Male,2,Rent,632000,Yes
+24,83980,High School,Female,4,Own,3759000,No
+38,50642,Bachelor,Male,11,Own,2308000,Yes
+57,97947,PhD,Male,5,Mortgage,1614000,Yes
+26,38087,Bachelor,Female,5,Rent,698000,Yes
+39,141061,Bachelor,Male,14,Rent,3218000,Yes
+49,129856,High School,Male,3,Mortgage,2746000,Yes
+29,35565,PhD,Male,4,Own,382000,Yes
+49,122175,High School,Male,24,Own,5293000,No
+33,35223,High School,Female,9,Rent,481000,Yes
+53,113759,Diploma,Female,4,Rent,3918000,No
+44,31402,High School,Female,1,Mortgage,160000,Yes
+42,83465,Bachelor,Male,13,Rent,316000,Yes
+28,105522,Bachelor,Female,4,Rent,3384000,No
+39,114746,Diploma,Female,20,Mortgage,2019000,No
+55,74419,High School,Male,18,Rent,2393000,No
+21,139811,High School,Female,2,Mortgage,884000,Yes
+51,120662,Diploma,Male,7,Rent,5513000,No
+40,47074,High School,Female,9,Mortgage,1715000,No
+49,107260,Bachelor,Female,4,Mortgage,4538000,No
+47,114970,Diploma,Male,16,Mortgage,952000,Yes
+38,63373,Diploma,Male,3,Rent,1060000,Yes
+33,115970,Diploma,Male,7,Own,2197000,Yes
+46,136788,Bachelor,Female,9,Mortgage,3654000,No
+26,126225,High School,Male,1,Rent,1976000,Yes
+44,119129,High School,Female,2,Rent,571000,Yes
+24,102485,Master,Male,3,Rent,1944000,No
+46,55169,High School,Male,26,Mortgage,756000,Yes
+46,123379,Bachelor,Female,5,Mortgage,2437000,Yes
+24,67345,Bachelor,Female,2,Own,745000,Yes
+51,89186,Diploma,Female,7,Mortgage,1253000,Yes
+37,60877,Bachelor,Male,15,Own,1877000,Yes
+52,60692,Master,Male,14,Own,1205000,Yes
+22,40489,Master,Male,3,Rent,724000,No
+28,144969,Diploma,Female,2,Own,3850000,No
+40,39211,Diploma,Female,1,Rent,1471000,No
+28,31213,Diploma,Male,5,Mortgage,606000,Yes
+34,141697,Bachelor,Female,10,Mortgage,4113000,No
+47,92152,Bachelor,Male,28,Rent,4280000,No
+26,76927,Diploma,Female,6,Own,2001000,Yes
+48,115874,Diploma,Female,26,Rent,5081000,No
+25,69831,Master,Female,4,Mortgage,2689000,No
+28,36629,High School,Male,3,Mortgage,172000,Yes
+44,114859,Bachelor,Female,11,Mortgage,2497000,Yes
+52,42880,Bachelor,Male,4,Rent,1463000,No
+27,91889,High School,Female,3,Rent,4355000,No
+32,143379,High School,Male,5,Rent,3310000,No
+58,141699,High School,Female,1,Rent,888000,Yes
+60,66902,Master,Male,7,Rent,1863000,No
+44,121439,High School,Male,13,Rent,950000,Yes
+38,99648,High School,Female,7,Mortgage,3644000,No
+34,82318,High School,Female,15,Rent,2087000,Yes
+45,38190,High School,Male,12,Rent,1347000,No
+44,68927,Bachelor,Female,24,Mortgage,2894000,No
+32,104750,Diploma,Male,9,Own,3240000,Yes
+21,148263,Bachelor,Male,0,Mortgage,4473000,No
+27,20635,Bachelor,Male,1,Own,758000,No
+59,113309,Master,Male,25,Mortgage,4618000,No
+37,130024,High School,Male,10,Own,5458000,No
+40,143656,Master,Male,6,Own,528000,Yes
+39,75094,Bachelor,Male,10,Mortgage,2071000,No
+52,35402,High School,Male,30,Rent,423000,Yes
+23,55226,Master,Male,1,Rent,2296000,No
+24,130570,Master,Female,0,Own,4156000,No
+32,134132,Diploma,Female,4,Rent,2861000,No
+40,102820,Master,Male,20,Mortgage,1095000,Yes
+47,35956,Bachelor,Male,22,Rent,633000,Yes
+40,35849,Bachelor,Female,18,Rent,1232000,No
+38,82162,PhD,Female,18,Rent,937000,Yes
+58,96474,Diploma,Female,4,Mortgage,608000,Yes
+27,24209,Master,Female,2,Rent,1037000,No
+43,109193,Diploma,Female,1,Own,4057000,No
+42,90786,Master,Female,0,Mortgage,1016000,Yes
+39,21599,Bachelor,Male,17,Rent,334000,Yes
+53,32438,Diploma,Male,32,Mortgage,1515000,No
+31,79061,Bachelor,Male,2,Rent,2734000,No
+59,113936,Diploma,Male,25,Rent,3428000,No
+34,127302,High School,Female,8,Own,2056000,Yes
+42,76069,High School,Female,1,Mortgage,1199000,Yes
+41,58396,Diploma,Female,21,Rent,223000,Yes
+54,145881,High School,Male,31,Own,5180000,Yes
+38,79611,High School,Male,11,Rent,317000,Yes
+32,61000,Bachelor,Male,9,Own,136000,Yes
+21,77501,Bachelor,Female,1,Own,2756000,No
+35,21571,Bachelor,Male,13,Own,985000,No
+54,59250,Diploma,Male,16,Own,2180000,No
+21,87022,Master,Female,2,Rent,2062000,No
+56,139398,Bachelor,Female,2,Own,3395000,Yes
+42,115970,High School,Female,4,Own,2559000,Yes
+26,121569,High School,Male,7,Own,2059000,Yes
+33,90837,Bachelor,Male,4,Rent,2362000,No
+43,34376,High School,Male,7,Rent,751000,No
+33,70820,Bachelor,Male,11,Rent,2090000,No
+25,149615,PhD,Female,1,Rent,6480000,No
+47,25742,High School,Male,14,Rent,1230000,Yes
+47,134296,High School,Male,8,Rent,755000,Yes
+25,108985,PhD,Female,1,Mortgage,2147000,Yes
+32,56908,Bachelor,Male,13,Rent,587000,No
+30,121139,High School,Male,2,Mortgage,2204000,No
+47,128797,Master,Male,2,Own,1961000,Yes
+50,25618,Master,Male,21,Mortgage,257000,Yes
+50,33834,Bachelor,Male,27,Own,1257000,No
+58,106548,Bachelor,Female,4,Own,2646000,Yes
+51,149884,Diploma,Female,23,Own,6638000,No
+33,23115,High School,Male,8,Mortgage,81000,Yes
+25,106539,Bachelor,Male,5,Own,541000,Yes
+45,37748,Diploma,Male,3,Own,776000,Yes
+57,104516,Bachelor,Female,35,Own,595000,Yes
+60,101031,Master,Female,22,Mortgage,1423000,Yes
+30,31757,High School,Female,10,Rent,1504000,No
+30,108495,Bachelor,Male,4,Own,1260000,Yes
+22,136615,Diploma,Male,3,Own,1518000,Yes
+26,132248,Master,Male,5,Mortgage,3754000,No
+43,23769,Diploma,Male,3,Own,592000,Yes
+42,51969,Bachelor,Male,22,Own,1492000,Yes
+35,51307,Bachelor,Female,13,Mortgage,992000,Yes
+33,78928,Diploma,Male,4,Own,3160000,No
+54,38592,Bachelor,Female,19,Rent,323000,Yes
+39,131065,Bachelor,Female,8,Rent,2845000,Yes
+53,120980,Bachelor,Female,19,Rent,4081000,No
+59,125086,Master,Male,34,Rent,5246000,No
+33,45766,PhD,Female,13,Rent,870000,Yes
+29,21894,Bachelor,Male,2,Mortgage,616000,No
+59,138383,Bachelor,Male,34,Mortgage,717000,Yes
+46,57558,High School,Male,12,Rent,566000,Yes
+32,105315,Master,Male,9,Own,546000,Yes
+45,138227,Bachelor,Female,20,Rent,4905000,No
+41,24701,Bachelor,Female,11,Mortgage,377000,Yes
+57,20711,High School,Female,16,Rent,731000,No
+31,20705,Master,Male,5,Own,105000,Yes
+60,40322,Diploma,Male,31,Rent,1681000,No
+58,26715,Bachelor,Female,13,Own,1080000,No
+28,126598,High School,Male,2,Rent,771000,Yes
+27,98770,PhD,Female,3,Mortgage,305000,Yes
+42,147407,High School,Female,4,Rent,676000,Yes
+22,124193,High School,Female,1,Mortgage,5125000,No
+32,145215,Master,Female,1,Own,1858000,Yes
+38,51012,Master,Male,1,Mortgage,1389000,No
+59,57414,Diploma,Male,26,Mortgage,1241000,Yes
+60,130423,Bachelor,Male,2,Mortgage,5034000,No
+27,51835,Bachelor,Male,5,Rent,1269000,No
+56,27440,Master,Male,28,Rent,687000,Yes
+24,106987,Diploma,Female,4,Rent,5082000,No
+50,124126,Bachelor,Male,14,Rent,1105000,Yes
+54,145866,Bachelor,Female,6,Own,5866000,No
+56,140614,Bachelor,Female,33,Mortgage,616000,Yes
+29,35630,Master,Female,9,Mortgage,854000,Yes
+56,120374,Bachelor,Male,22,Own,5149000,No
+25,129997,High School,Female,0,Own,4238000,No
+41,110756,Master,Male,0,Mortgage,3713000,No
+39,126574,Master,Male,6,Mortgage,1786000,Yes
+33,128938,Master,Male,2,Rent,2741000,No
+21,78051,High School,Male,2,Own,1472000,Yes
+51,25219,Diploma,Male,6,Mortgage,655000,Yes
+34,79305,Bachelor,Male,4,Rent,1845000,No
+47,46231,High School,Female,28,Rent,788000,Yes
+37,34784,PhD,Male,15,Mortgage,558000,No
+35,36240,Diploma,Male,3,Mortgage,491000,Yes
+56,110659,Bachelor,Female,13,Mortgage,2080000,Yes
+24,85589,Master,Female,3,Mortgage,762000,Yes
+50,90179,Diploma,Female,21,Rent,3798000,No
+50,116875,Diploma,Male,29,Rent,3471000,No
+36,91275,Bachelor,Female,15,Own,744000,Yes
+31,101902,Bachelor,Female,12,Own,3456000,Yes
+21,31183,Bachelor,Male,0,Own,1278000,No
+58,130647,Bachelor,Male,8,Own,1689000,Yes
+58,78341,Master,Female,20,Rent,699000,Yes
+30,40177,Bachelor,Male,0,Mortgage,96000,Yes
+22,125733,High School,Male,1,Rent,525000,Yes
+25,115501,Diploma,Female,1,Rent,4281000,No
+23,26893,Diploma,Female,4,Rent,1275000,Yes
+54,45095,High School,Female,2,Rent,183000,Yes
+56,22047,High School,Female,5,Mortgage,803000,No
+27,55198,Bachelor,Female,1,Rent,293000,Yes
+50,32997,Diploma,Male,4,Rent,965000,No
+28,112288,PhD,Male,5,Mortgage,4130000,No
+35,87932,Diploma,Female,6,Own,1629000,Yes
+44,147427,High School,Male,23,Rent,369000,Yes
+49,117425,Master,Male,8,Rent,3450000,No
+55,99501,Master,Female,19,Rent,4736000,No
+22,86211,Diploma,Female,2,Own,1194000,Yes
+28,27085,Diploma,Male,6,Rent,290000,Yes
+32,29126,High School,Male,11,Rent,224000,Yes
+33,100120,Bachelor,Female,3,Rent,2757000,No
+60,20569,Bachelor,Male,18,Own,605000,Yes
+52,25505,Diploma,Female,27,Rent,981000,No
+33,48487,High School,Female,12,Mortgage,1777000,No
+59,134939,Bachelor,Female,22,Rent,5810000,No
+40,79661,PhD,Male,14,Own,3112000,No
+41,112245,Bachelor,Female,19,Rent,1501000,Yes
+38,73503,Bachelor,Male,12,Rent,2027000,No
+26,42506,High School,Female,7,Rent,667000,Yes
+58,68250,Diploma,Male,4,Mortgage,1172000,Yes
+21,31923,Diploma,Male,1,Mortgage,1432000,No
+27,120133,Master,Female,1,Rent,4009000,No
+30,43859,Master,Male,1,Rent,2054000,No
+32,68929,Master,Female,6,Mortgage,1460000,Yes
+26,147404,PhD,Female,1,Own,3939000,No
+21,96955,PhD,Male,1,Rent,2366000,No
+48,79613,PhD,Male,13,Rent,552000,Yes
+59,90592,High School,Female,22,Own,1168000,Yes
+25,121931,High School,Male,6,Mortgage,3203000,No
+32,53082,Diploma,Male,11,Own,271000,No
+41,102733,Bachelor,Male,8,Mortgage,4607000,No
+58,133450,High School,Male,11,Own,1027000,Yes
+48,94414,Master,Female,23,Rent,1049000,No
+51,78050,Bachelor,Male,4,Own,2904000,No
+44,38867,Bachelor,Female,14,Rent,251000,Yes
+37,52277,High School,Male,8,Rent,2269000,No
+28,142984,Diploma,Female,1,Rent,5059000,No
+55,90364,High School,Male,22,Rent,466000,Yes
+53,59174,Master,Male,11,Mortgage,2002000,No
+22,74388,Bachelor,Female,0,Rent,2310000,No
+49,95142,Bachelor,Male,20,Rent,3505000,No
+24,89881,Diploma,Male,1,Own,3604000,No
+50,110971,Diploma,Female,21,Own,3889000,Yes
+54,53474,Bachelor,Male,5,Mortgage,1549000,No
+26,104400,Master,Male,3,Mortgage,1757000,Yes
+38,77548,Master,Male,16,Mortgage,2642000,No
+25,142278,Diploma,Female,1,Rent,6548000,No
+43,40530,Master,Female,19,Own,1176000,Yes
+58,39297,High School,Female,25,Own,1280000,Yes
+24,80016,Master,Female,5,Rent,1769000,No
+36,86086,High School,Male,3,Rent,3166000,Yes
+59,109814,Diploma,Male,25,Rent,5259000,No
+33,72524,Master,Male,14,Own,680000,Yes
+26,138783,High School,Male,6,Rent,1570000,Yes
+40,81642,Bachelor,Male,4,Rent,2189000,No
+41,36813,Bachelor,Female,18,Mortgage,889000,Yes
+47,35498,Diploma,Female,3,Mortgage,1004000,No
+33,146543,Bachelor,Female,8,Rent,624000,Yes
+59,37432,Master,Female,17,Mortgage,771000,Yes
+41,143221,Master,Female,12,Rent,4127000,No
+32,56150,Diploma,Male,7,Mortgage,1624000,No
+59,32143,Bachelor,Female,1,Mortgage,1036000,No
+57,59611,Diploma,Female,18,Rent,2094000,No
+40,99911,Diploma,Male,20,Mortgage,3148000,No
+21,75627,High School,Male,1,Mortgage,2900000,No
+44,122126,Master,Female,7,Mortgage,3754000,No
+43,99428,Master,Male,24,Mortgage,2657000,Yes
+26,72102,Master,Female,0,Own,2155000,No
+46,102502,Bachelor,Female,13,Rent,682000,No
+54,146291,Bachelor,Male,18,Mortgage,2131000,Yes
+25,73535,Bachelor,Male,3,Own,1931000,Yes
+49,39947,Bachelor,Male,28,Own,1684000,No
+26,73142,Bachelor,Male,3,Rent,2431000,No
+50,129215,High School,Male,31,Own,796000,Yes
+37,48291,High School,Female,1,Rent,1412000,No
+21,143389,PhD,Male,2,Mortgage,1749000,Yes
+59,96480,Bachelor,Male,21,Rent,3451000,No
+27,98205,PhD,Male,2,Mortgage,3934000,No
+44,61215,High School,Female,5,Mortgage,1794000,No
+28,139660,Bachelor,Male,7,Own,4078000,Yes
+58,24687,Diploma,Male,22,Own,434000,Yes
+50,58827,Diploma,Female,19,Rent,1325000,Yes
+53,74392,High School,Male,1,Mortgage,3106000,No
+38,82046,High School,Male,11,Mortgage,2894000,No
+39,81637,Master,Male,20,Rent,2115000,Yes
+46,39230,Diploma,Male,0,Rent,743000,No
+52,49327,Bachelor,Male,15,Rent,213000,Yes
+54,32381,Bachelor,Female,17,Own,278000,Yes
+21,94420,Bachelor,Male,2,Mortgage,1027000,Yes
+47,65613,Bachelor,Male,8,Mortgage,1258000,Yes
+25,93550,High School,Male,3,Rent,4250000,No
+32,96663,PhD,Female,10,Mortgage,2439000,Yes
+54,111260,Master,Female,2,Rent,1424000,Yes
+31,91115,Bachelor,Male,10,Mortgage,625000,Yes
+52,104233,Bachelor,Male,27,Rent,1831000,Yes
+39,96330,High School,Male,15,Own,3807000,No
+30,104816,Master,Male,7,Mortgage,2058000,Yes
+34,100164,Diploma,Male,11,Rent,3760000,No
+42,61108,High School,Male,18,Own,2379000,No
+51,52017,Diploma,Female,29,Mortgage,369000,Yes
+45,122366,Master,Male,11,Rent,3671000,No
+58,64551,Bachelor,Male,16,Rent,2977000,No
+55,91389,Master,Male,22,Own,1873000,Yes
+51,45606,Master,Female,6,Rent,198000,Yes
+45,76084,Diploma,Female,23,Rent,3384000,No
+32,88856,Master,Male,10,Own,3790000,No
+37,101382,Bachelor,Male,11,Mortgage,2638000,Yes
+25,88429,Bachelor,Female,2,Rent,2423000,No
+35,66885,High School,Female,5,Rent,785000,Yes
+58,145031,PhD,Male,15,Mortgage,5757000,No
+38,86656,Diploma,Female,13,Own,2161000,Yes
